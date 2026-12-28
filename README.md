@@ -8,7 +8,7 @@ Souya comes to at the crossing he passes every day on his way to school, just as
 
 ## What you need
 - A Windows PC. The patch was tested on Windows 11. The game's own manual lists Windows 8.1, 10 and 11.
-- The **Refine Edition** (`akeyoruR.zip`), free from the [official page](https://gensou1945.sakura.ne.jp/akeyoru.htm). The patch is not made for the original 2010 version.
+- The **Refine Edition** (`akeyoruR.zip`), free from the [official page](https://gensou1945.sakura.ne.jp/akeyoru.htm). Click the green button at the bottom of the page to download. If it doesn't appear to work, right-click and click "save link as". Confirm the download. The patch is not made for the original 2010 version.
 - `patch.xp3` from the [latest release](../../releases/latest).
 
 You don't need to set Windows to Japanese or install any fonts.
